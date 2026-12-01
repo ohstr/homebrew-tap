@@ -5,21 +5,21 @@
 class NcliRc < Formula
   desc "Release-candidate build of ncli -- see the ncli formula for stable installs."
   homepage "https://github.com/ohstr/ncli"
-  version "0.8.0-rc.54"
+  version "0.8.0-rc.55"
   license "Unlicense"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ohstr/ncli/releases/download/v0.8.0-rc.54/ncli_darwin_amd64.tar.gz"
-      sha256 "347e6b5e7bd5510d106d22a204b307ee9d9baf2c179d0516070b7d49ec5b14c2"
+      url "https://github.com/ohstr/ncli/releases/download/v0.8.0-rc.55/ncli_darwin_amd64.tar.gz"
+      sha256 "607dfd83eb59dccc912d4b0e7a3f5082bec1e09bc08bdb957c75eae0f1efc5a9"
 
       define_method(:install) do
         bin.install "ncli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ohstr/ncli/releases/download/v0.8.0-rc.54/ncli_darwin_arm64.tar.gz"
-      sha256 "446181b1c521eb847023df4d54f9e3857948283c6f56f73795b8a662c0d56114"
+      url "https://github.com/ohstr/ncli/releases/download/v0.8.0-rc.55/ncli_darwin_arm64.tar.gz"
+      sha256 "29574e48a3e435cc713e350e987c3aa94491e329001c6e41ba780362796d6ff3"
 
       define_method(:install) do
         bin.install "ncli"
@@ -29,15 +29,15 @@ class NcliRc < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ohstr/ncli/releases/download/v0.8.0-rc.54/ncli_linux_amd64.tar.gz"
-      sha256 "e5f3ab7ea40d2b31c8909251849a8fab8161bb64c454dd7ea8fd9e03c695f2b3"
+      url "https://github.com/ohstr/ncli/releases/download/v0.8.0-rc.55/ncli_linux_amd64.tar.gz"
+      sha256 "5841c3d81fa8385e1dfa094b3a42652019d864d31d6706be43fdeb5dfa678f37"
       define_method(:install) do
         bin.install "ncli"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ohstr/ncli/releases/download/v0.8.0-rc.54/ncli_linux_arm64.tar.gz"
-      sha256 "ce9734d51b55da8b53472594cb7c6112c08eafd45c1e2b0a5a8183b373e3a22a"
+      url "https://github.com/ohstr/ncli/releases/download/v0.8.0-rc.55/ncli_linux_arm64.tar.gz"
+      sha256 "d3cdbf22b56febc2b55a507af241e2c729c57dc3f7fa6c9a5b79f59aa893d635"
       define_method(:install) do
         bin.install "ncli"
       end
